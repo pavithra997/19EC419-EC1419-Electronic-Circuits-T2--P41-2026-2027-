@@ -12,6 +12,7 @@
 
 
 ## circuit diagram
+<img width="1280" height="877" alt="image" src="https://github.com/user-attachments/assets/9eeae63a-09cc-45ef-b61c-470a747115c4" />
 
 ## graph
 
