@@ -1,4 +1,4 @@
-# Electronic-Circuits-EC1419
+111# Electronic-Circuits-EC1419
 
 <img width="686" height="718" alt="image" src="https://github.com/user-attachments/assets/17c40c51-e446-40dc-ae5e-529c6488707e" />
 <img width="652" height="132" alt="image" src="https://github.com/user-attachments/assets/1bae20ca-6142-485d-a594-d015bb0c075f" />
@@ -12,9 +12,14 @@
 
 
 ## circuit diagram
+<img width="1280" height="877" alt="image" src="https://github.com/user-attachments/assets/f97f44e4-fb88-4d7b-9741-03bcfadd4d14" />
+
 
 ## graph
+<img width="1280" height="931" alt="image" src="https://github.com/user-attachments/assets/f76387af-37a0-43a0-81f7-4d69283729bd" />
 
-## calculation
+
 
 ## result
+<img width="1280" height="969" alt="image" src="https://github.com/user-attachments/assets/f08263cb-605e-4cb0-8530-119014dcf084" />
+
