@@ -15,7 +15,9 @@
 <img width="1280" height="877" alt="image" src="https://github.com/user-attachments/assets/9eeae63a-09cc-45ef-b61c-470a747115c4" />
 
 ## graph
+<img width="1280" height="931" alt="image" src="https://github.com/user-attachments/assets/f454f73f-898a-4d46-8cba-56b259f30d3d" />
 
 ## calculation
 
 ## result
+<img width="1280" height="969" alt="image" src="https://github.com/user-attachments/assets/27b99e36-db5d-4368-8881-069e790b3007" />
