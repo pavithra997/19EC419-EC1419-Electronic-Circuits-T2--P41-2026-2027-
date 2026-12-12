@@ -9,5 +9,9 @@
 ## tabulation
 
 ## attach graph sheet
+<img width="1280" height="933" alt="image" src="https://github.com/user-attachments/assets/f0aeeccf-5453-45fc-8daa-a5bcf0e73821" />
+
 
 ## result
+<img width="1280" height="612" alt="image" src="https://github.com/user-attachments/assets/d2a6a9fe-0ca9-4d1e-a7b8-9cff45fb72c0" />
+
