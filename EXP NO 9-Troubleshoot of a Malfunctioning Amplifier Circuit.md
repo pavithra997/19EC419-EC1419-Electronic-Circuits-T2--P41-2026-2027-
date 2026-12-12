@@ -10,5 +10,8 @@
 ## Tabulation
 
 ## attach semilog graph
+<img width="1280" height="792" alt="image" src="https://github.com/user-attachments/assets/34cfc684-d093-42e5-bff5-d8018d5d63a4" />
+
 
 ## result
+<img width="1280" height="793" alt="image" src="https://github.com/user-attachments/assets/d27a5c1a-1112-44e4-bba1-ac300221e900" />
